@@ -1,12 +1,16 @@
-### Pablo Pérez
+# Hi, I'm Pablo Pérez 👋
 
-Full-stack software engineer based in Madrid, Spain. Five years building web platforms, backend APIs, and applied computer vision pipelines across healthcare, B2B automotive, and transactional SaaS.
+**Full-Stack & Mobile Engineer** based in **Madrid, Spain** — focused on crafting production mobile apps in **Flutter**, modern web products in **TypeScript**, and scalable backends & AI workflows in **Python** and **Node.js**.
 
-Most of my day-to-day code lives in private company and product repositories:
-- **Nordhealth:** Full-stack healthcare and veterinary SaaS in Python (Django), relational data models, and TypeScript / Vue / Nuxt and Web Components interfaces.
-- **Nextlane:** Dealer web platform migration (Vue 2 to Next.js / React / TypeScript) and an on-device OpenCV vehicle damage tracking pipeline across iOS and Android native bridges.
-- **We Build IT:** TypeScript / Node.js (NestJS) and PostgreSQL backends, Stripe webhook reconciliation, and bidirectional real-time client sync.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo%20Miguel%20P%C3%A9rez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-miguel-perez/)
+![Location](https://img.shields.io/badge/Location-Madrid%2C%20Spain-1f2937?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Flutter%20%7C%20TypeScript%20%7C%20Python%20%7C%20Applied%20AI-0f766e?style=flat-square)
 
-**Core stack:** Python, Django, TypeScript, React, Next.js, Node.js, NestJS, Vue / Nuxt, PostgreSQL, OpenCV, Docker, GitHub Actions.
+---
 
-[LinkedIn](https://www.linkedin.com/in/pablo-miguel-perez/) · perez51160900@gmail.com
+### 🛠️ Core Stack & Architecture
+
+- **Mobile Engineering:** Flutter, Dart, BLoC / Cubit, Riverpod, GoRouter, Clean Architecture & MVVM
+- **Web Frontend:** TypeScript, Vue / Nuxt, React / Next.js, Tailwind CSS, Vitest, Playwright
+- **Backend & Python:** Python, Node.js, NestJS, PostgreSQL, MongoDB, REST APIs & WebSockets
+- **AI & Tooling:** Python AI / LLM workflows, Docker, GitHub Actions CI/CD, Firebase, Vercel
